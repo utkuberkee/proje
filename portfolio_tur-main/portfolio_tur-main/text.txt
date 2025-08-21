@@ -1,0 +1,7 @@
+text
+beyaz #FFFFFF
+grimsi #B6B8BA
+gri #414141
+koyu gri #161616
+siyah #000000
+
